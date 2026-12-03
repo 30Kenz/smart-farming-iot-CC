@@ -1,4 +1,7 @@
-
+// gateway.js — Virtual Gateway (Fog Layer) IoTeam
+// Menerima telemetri, menjalankan Edge Computing Rules, simulasi Multi-Sig,
+// verifikasi aliran air, lalu membuat log ber-hash yang juga dicatat ke blockchain (FarmData).
+// Hasil tiap pesan dicetak sebagai JSON dan disimpan ke results.json.
 
 const mqtt = require("mqtt");
 const crypto = require("crypto");
@@ -19,6 +22,7 @@ const RULES = {
   PH_MAX: 7.5,
 };
 
+// Rantai hash sederhana untuk mensimulasikan immutable ledger
 let previousHash = "0".repeat(64);
 const results = loadResults();
 
@@ -37,10 +41,11 @@ function loadResults() {
       previousHash = existing[existing.length - 1].blockchain_log.hash;
       return existing;
     }
-  } catch (_) {}
+  } catch (_) { /* file belum ada atau rusak → mulai baru */ }
   return [];
 }
 
+// Langkah 3: Pemeriksaan aturan di gateway
 function evaluateRules(t) {
   const reasons = [];
   const tempOk = t.air_temperature_celsius < RULES.MAX_AIR_TEMP;
@@ -64,10 +69,12 @@ function evaluateRules(t) {
   };
 }
 
+// Langkah 5: Simulasi konsensus Multi-Sig (Pengawas + Ahli Agronomi)
 function multiSigConsensus(isCritical) {
   if (!isCritical) {
     return { required: false, approvals: {}, approved: true };
   }
+  // Simulasi: tiap penandatangan menyetujui dengan peluang 80%
   const approvals = {
     pengawas: Math.random() > 0.2,
     ahli_agronomi: Math.random() > 0.2,
@@ -79,6 +86,7 @@ function multiSigConsensus(isCritical) {
   };
 }
 
+// Langkah 6: Verifikasi fisik dari sensor aliran air
 function verifyActuator(shouldPump, a) {
   let status;
   if (shouldPump && a.pump_status && a.water_flow_liters > 0) status = "VERIFIED";
@@ -95,6 +103,7 @@ function verifyActuator(shouldPump, a) {
   };
 }
 
+// Langkah 7: Log kriptografis (SHA-256, berantai ke hash sebelumnya)
 function createBlockchainLog(record) {
   const data = JSON.stringify(record);
   const hash = crypto.createHash("sha256").update(previousHash + data).digest("hex");

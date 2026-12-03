@@ -1,11 +1,14 @@
+// subscriber.js — Menerima payload sensor IoTeam dan menampilkannya sebagai JSON
+// Setiap data yang diterima dicetak rapi di terminal dan disimpan ke results.json.
+
 const mqtt = require("mqtt");
 const fs = require("fs");
 
-const BROKER_URL = "mqtt://broker.hivemq.com";
+const BROKER_URL = "mqtt://broker.hivemq.com"; // harus sama dengan sensor.js
 const TOPIC = "ioteam/irrigation/telemetry";
 const RESULT_FILE = "results.json";
 
-
+// Muat data lama (kalau ada) supaya results.json terus bertambah
 let results = [];
 try {
   const existing = JSON.parse(fs.readFileSync(RESULT_FILE, "utf8"));
@@ -35,6 +38,7 @@ client.on("message", (_topic, message) => {
     return;
   }
 
+  // Tampilkan persis seperti format payload, dengan indentasi 2 spasi
   console.log(JSON.stringify(payload, null, 2));
   console.log("-".repeat(40));
 
