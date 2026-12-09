@@ -18,7 +18,10 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+<<<<<<< HEAD
     "ethers": "^6.17.0",
+=======
+>>>>>>> e6cc6dd6708666406a0c20ca29ba446166e18217
     "mqtt": "^5.16.1"
   },
   "devDependencies": {
