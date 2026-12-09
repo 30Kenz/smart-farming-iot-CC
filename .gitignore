@@ -1,0 +1,11 @@
+node_modules/
+
+# Hardhat
+artifacts/
+cache/
+
+# File hasil deploy (berisi alamat contract lokal, dibuat ulang tiap deploy)
+deployment.json
+
+# File sementara penulisan atomik
+results.json.tmp
