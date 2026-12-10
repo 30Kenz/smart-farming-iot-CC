@@ -1,0 +1,1 @@
+A blockchain-based smart farming system that integrates IoT technology to monitor agricultural conditions and securely record farming data. It ensures data transparency, traceability, and reliability throughout the agricultural process, helping farmers make better decisions and improve farming efficiency.
