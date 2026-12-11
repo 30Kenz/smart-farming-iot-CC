@@ -11017,7 +11017,6 @@
         "onchain_index": 117
       }
     }
-<<<<<<< HEAD
   },
   {
     "device_id": "ESP32_NODE_01",
@@ -11802,7 +11801,1334 @@
         "onchain_index": 27
       }
     }
-=======
->>>>>>> e6cc6dd6708666406a0c20ca29ba446166e18217
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:42:27.000Z",
+    "processed_at": "2026-12-11T08:42:27.444Z",
+    "telemetry": {
+      "soil_moisture_percent": 28,
+      "soil_temperature_celsius": 23.7,
+      "air_temperature_celsius": 22.3,
+      "air_humidity_percent": 91.5,
+      "water_ph": 7.5
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": false,
+      "water_flow_liters": 0,
+      "status": "IDLE"
+    },
+    "blockchain_log": {
+      "previous_hash": "ad804e851daf2c2e75f2912570a7b07cf17fa20ef2259318a1d59c88ac201540",
+      "hash": "7413ab685ce44e014abbedec53b8b4710745f0079ab8d8c8ec803d3534fd11e0",
+      "onchain": {
+        "tx_hash": "0x4c0b09b478292649a1c1f41cdb4e57bad76b1d3432ba24a8aefd62a0cafa9362",
+        "block_number": 2,
+        "onchain_index": 0
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:42:32.000Z",
+    "processed_at": "2026-12-11T08:42:32.445Z",
+    "telemetry": {
+      "soil_moisture_percent": 48,
+      "soil_temperature_celsius": 30.9,
+      "air_temperature_celsius": 30.4,
+      "air_humidity_percent": 84.8,
+      "water_ph": 6
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": false,
+      "water_flow_liters": 0,
+      "status": "IDLE"
+    },
+    "blockchain_log": {
+      "previous_hash": "7413ab685ce44e014abbedec53b8b4710745f0079ab8d8c8ec803d3534fd11e0",
+      "hash": "78b7e7a9c77e9f18060ebf3194bab814386a06816cf4f54ba53fe50434854ab3",
+      "onchain": {
+        "tx_hash": "0xbceeb8491a50c919671cad9054282caec6e0cca9e0fd5bd704a061c9c61698a5",
+        "block_number": 3,
+        "onchain_index": 1
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:42:37.000Z",
+    "processed_at": "2026-12-11T08:42:37.460Z",
+    "telemetry": {
+      "soil_moisture_percent": 74,
+      "soil_temperature_celsius": 21.2,
+      "air_temperature_celsius": 29.2,
+      "air_humidity_percent": 75.8,
+      "water_ph": 6.1
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 15.3,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "78b7e7a9c77e9f18060ebf3194bab814386a06816cf4f54ba53fe50434854ab3",
+      "hash": "bdee4de1a60b999244260ecfaac1248f74868cd9646430cd01dc451b76c920c1",
+      "onchain": {
+        "tx_hash": "0xe156490eb955b080afe778558ae13eaef8bdec597942bc4d580f24b88fd1b0bf",
+        "block_number": 4,
+        "onchain_index": 2
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:42:42.000Z",
+    "processed_at": "2026-12-11T08:42:42.530Z",
+    "telemetry": {
+      "soil_moisture_percent": 59,
+      "soil_temperature_celsius": 32.7,
+      "air_temperature_celsius": 35.2,
+      "air_humidity_percent": 93.3,
+      "water_ph": 8.1
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": false,
+      "water_flow_liters": 0,
+      "status": "IDLE"
+    },
+    "blockchain_log": {
+      "previous_hash": "bdee4de1a60b999244260ecfaac1248f74868cd9646430cd01dc451b76c920c1",
+      "hash": "c29839cbd983cd96af09942b391b693d7dd0280d7a9863a80c155f5386c8a6f9",
+      "onchain": {
+        "tx_hash": "0xfe7004f80428a6ce4bd9e7cfaeb422e64db2fdc283534e7e07f0e407c9aca8d1",
+        "block_number": 5,
+        "onchain_index": 3
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:42:47.000Z",
+    "processed_at": "2026-12-11T08:42:47.479Z",
+    "telemetry": {
+      "soil_moisture_percent": 54,
+      "soil_temperature_celsius": 21.5,
+      "air_temperature_celsius": 23.3,
+      "air_humidity_percent": 69.5,
+      "water_ph": 8.1
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 15.1,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "c29839cbd983cd96af09942b391b693d7dd0280d7a9863a80c155f5386c8a6f9",
+      "hash": "b2226ffdd10b71e5eedb28e17c2d385412cfee8745a18ff14b64cff2c5c36584",
+      "onchain": {
+        "tx_hash": "0x2f37afaa91f89837b7dc933cc827f6472658b64dbd1de4b7dc41525d461fcd72",
+        "block_number": 6,
+        "onchain_index": 4
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:42:52.000Z",
+    "processed_at": "2026-12-11T08:42:52.480Z",
+    "telemetry": {
+      "soil_moisture_percent": 25,
+      "soil_temperature_celsius": 30.3,
+      "air_temperature_celsius": 40,
+      "air_humidity_percent": 90.8,
+      "water_ph": 5.3
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 5.2,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "b2226ffdd10b71e5eedb28e17c2d385412cfee8745a18ff14b64cff2c5c36584",
+      "hash": "aec53de5089d13f4ab8aa8c92bd8d6a8d392daf74fec8a8fa77309dc007926de",
+      "onchain": {
+        "tx_hash": "0x59b61359bee2b5e1f8f23d29708f034898183274af7abe9de1334c6b20b96a11",
+        "block_number": 7,
+        "onchain_index": 5
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:42:57.000Z",
+    "processed_at": "2026-12-11T08:42:57.549Z",
+    "telemetry": {
+      "soil_moisture_percent": 76,
+      "soil_temperature_celsius": 30.4,
+      "air_temperature_celsius": 31.8,
+      "air_humidity_percent": 40.5,
+      "water_ph": 6.9
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 16.4,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "aec53de5089d13f4ab8aa8c92bd8d6a8d392daf74fec8a8fa77309dc007926de",
+      "hash": "6a3d9f82e6c2b3e975727a7fcbbe471f9b8ecfea89d492d0a6c29b9c4642778a",
+      "onchain": {
+        "tx_hash": "0xd2dcafcba22e705042f5e52c1b09e55a58b19abdb5e4785d69d8bce5f10eb831",
+        "block_number": 8,
+        "onchain_index": 6
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:43:02.000Z",
+    "processed_at": "2026-12-11T08:43:02.520Z",
+    "telemetry": {
+      "soil_moisture_percent": 42,
+      "soil_temperature_celsius": 26.5,
+      "air_temperature_celsius": 27.3,
+      "air_humidity_percent": 92.4,
+      "water_ph": 6
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 10,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "6a3d9f82e6c2b3e975727a7fcbbe471f9b8ecfea89d492d0a6c29b9c4642778a",
+      "hash": "e78ab9f2570cd28a02ea5406dccf04e42fdf1bd6deabdb1fbaab0830dfee7050",
+      "onchain": {
+        "tx_hash": "0x6bf863524f43ec6a9775a49eb259d3e1ae4e8dadb09fd55d112256411980a11c",
+        "block_number": 9,
+        "onchain_index": 7
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:43:07.000Z",
+    "processed_at": "2026-12-11T08:43:07.506Z",
+    "telemetry": {
+      "soil_moisture_percent": 30,
+      "soil_temperature_celsius": 20.2,
+      "air_temperature_celsius": 22.7,
+      "air_humidity_percent": 46.1,
+      "water_ph": 5.5
+    },
+    "decision": "IRRIGATE",
+    "actuator_verification": {
+      "pump_command": "ON",
+      "pump_status_reported": true,
+      "water_flow_liters": 8.2,
+      "status": "VERIFIED"
+    },
+    "blockchain_log": {
+      "previous_hash": "e78ab9f2570cd28a02ea5406dccf04e42fdf1bd6deabdb1fbaab0830dfee7050",
+      "hash": "c62bb26ad17ace67d41bf0da0cbedc0b629ab0d26ae7bcdafa2631d3a4a11ddc",
+      "onchain": {
+        "tx_hash": "0x98b4d84191ec7aad533968c3ea7a1247255dde9eb018d6073c049e130f3a3d93",
+        "block_number": 10,
+        "onchain_index": 8
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:43:12.000Z",
+    "processed_at": "2026-12-11T08:43:12.547Z",
+    "telemetry": {
+      "soil_moisture_percent": 34,
+      "soil_temperature_celsius": 31.1,
+      "air_temperature_celsius": 22.7,
+      "air_humidity_percent": 73.5,
+      "water_ph": 8.2
+    },
+    "decision": "IRRIGATE",
+    "actuator_verification": {
+      "pump_command": "ON",
+      "pump_status_reported": false,
+      "water_flow_liters": 0,
+      "status": "FAILED_PUMP_OFF"
+    },
+    "blockchain_log": {
+      "previous_hash": "c62bb26ad17ace67d41bf0da0cbedc0b629ab0d26ae7bcdafa2631d3a4a11ddc",
+      "hash": "1d24b25ed54f66e7719cf94367b4f3fcc11308d3c686471900ac0bf8c7f5ef3f",
+      "onchain": {
+        "tx_hash": "0xb90cd2e18960b170cf68a8cd250feaec8aaf5a48e516a31a38af41f413f1e846",
+        "block_number": 11,
+        "onchain_index": 9
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:43:17.000Z",
+    "processed_at": "2026-12-11T08:43:17.525Z",
+    "telemetry": {
+      "soil_moisture_percent": 55,
+      "soil_temperature_celsius": 31,
+      "air_temperature_celsius": 30.6,
+      "air_humidity_percent": 48.1,
+      "water_ph": 5.6
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 0,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "1d24b25ed54f66e7719cf94367b4f3fcc11308d3c686471900ac0bf8c7f5ef3f",
+      "hash": "6f811d7644fcab2d5bf06ab12f41af6958302dcab726efd959af48a2cc96cf43",
+      "onchain": {
+        "tx_hash": "0x260e3d208e8f7f4301d69dc2dac928c40b32ffe0a169ca4ad3b60420a764ba42",
+        "block_number": 12,
+        "onchain_index": 10
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:43:22.000Z",
+    "processed_at": "2026-12-11T08:43:22.532Z",
+    "telemetry": {
+      "soil_moisture_percent": 54,
+      "soil_temperature_celsius": 26.7,
+      "air_temperature_celsius": 35.9,
+      "air_humidity_percent": 64.7,
+      "water_ph": 6.5
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": false,
+      "water_flow_liters": 0,
+      "status": "IDLE"
+    },
+    "blockchain_log": {
+      "previous_hash": "6f811d7644fcab2d5bf06ab12f41af6958302dcab726efd959af48a2cc96cf43",
+      "hash": "fe2b02d9fa0f2225888735e2fa3358c09ff82255ec3b7747b2fdb771e41156da",
+      "onchain": {
+        "tx_hash": "0xb10b64882adf7c62d0ea21b427b48cf7849df446959146418511816105b49f61",
+        "block_number": 13,
+        "onchain_index": 11
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:43:27.000Z",
+    "processed_at": "2026-12-11T08:43:27.837Z",
+    "telemetry": {
+      "soil_moisture_percent": 23,
+      "soil_temperature_celsius": 31,
+      "air_temperature_celsius": 37.1,
+      "air_humidity_percent": 81.1,
+      "water_ph": 8.2
+    },
+    "decision": "REJECTED_BY_MULTISIG",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 0,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "fe2b02d9fa0f2225888735e2fa3358c09ff82255ec3b7747b2fdb771e41156da",
+      "hash": "e2bd4947265d53ca7e1e62c580198b4a602ff23b9fcb0cbf16754c0cf4cd99c6",
+      "onchain": {
+        "tx_hash": "0x086a6eb5e45da47ea20a9d2f4ea878851a8338e9c41b60b4b5b8ebd95f4af411",
+        "block_number": 14,
+        "onchain_index": 12
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:43:32.000Z",
+    "processed_at": "2026-12-11T08:43:32.563Z",
+    "telemetry": {
+      "soil_moisture_percent": 75,
+      "soil_temperature_celsius": 27.6,
+      "air_temperature_celsius": 34.1,
+      "air_humidity_percent": 59.4,
+      "water_ph": 5.1
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 8.5,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "e2bd4947265d53ca7e1e62c580198b4a602ff23b9fcb0cbf16754c0cf4cd99c6",
+      "hash": "baa65fd0df2621a89bbadf566f3d562256ecd4eee2f37cdc7a5fc1085a391d5b",
+      "onchain": {
+        "tx_hash": "0x3ff6c52bafe1a6eb0bc63969975bcec3da7818c2aa51eafe05ac58463f23a791",
+        "block_number": 15,
+        "onchain_index": 13
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:43:37.000Z",
+    "processed_at": "2026-12-11T08:43:37.567Z",
+    "telemetry": {
+      "soil_moisture_percent": 26,
+      "soil_temperature_celsius": 24.9,
+      "air_temperature_celsius": 24.3,
+      "air_humidity_percent": 47.3,
+      "water_ph": 8.3
+    },
+    "decision": "IRRIGATE",
+    "actuator_verification": {
+      "pump_command": "ON",
+      "pump_status_reported": true,
+      "water_flow_liters": 7.6,
+      "status": "VERIFIED"
+    },
+    "blockchain_log": {
+      "previous_hash": "baa65fd0df2621a89bbadf566f3d562256ecd4eee2f37cdc7a5fc1085a391d5b",
+      "hash": "1ac4d27aed583cf398f6453fa4e238bba25c65bbf80a1f6692f6151933802636",
+      "onchain": {
+        "tx_hash": "0xefbf26102d70946e1f1f373da0a9cdeafcc26484787e93e98d1b3af03d4e135b",
+        "block_number": 16,
+        "onchain_index": 14
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:43:42.000Z",
+    "processed_at": "2026-12-11T08:43:42.576Z",
+    "telemetry": {
+      "soil_moisture_percent": 77,
+      "soil_temperature_celsius": 34.6,
+      "air_temperature_celsius": 35.3,
+      "air_humidity_percent": 62.2,
+      "water_ph": 6.1
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 13.6,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "1ac4d27aed583cf398f6453fa4e238bba25c65bbf80a1f6692f6151933802636",
+      "hash": "da39bc76e3627142b0d87486cdfa5b95fe2ac198a82f8a22d6cbbe2d895884c1",
+      "onchain": {
+        "tx_hash": "0xe47c2d46beb44ff865694745d9a63f8952bf78327df70eb3c81d469ea4b5dfa6",
+        "block_number": 17,
+        "onchain_index": 15
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:43:47.000Z",
+    "processed_at": "2026-12-11T08:43:47.570Z",
+    "telemetry": {
+      "soil_moisture_percent": 16,
+      "soil_temperature_celsius": 27.5,
+      "air_temperature_celsius": 34,
+      "air_humidity_percent": 40.3,
+      "water_ph": 5.2
+    },
+    "decision": "IRRIGATE",
+    "actuator_verification": {
+      "pump_command": "ON",
+      "pump_status_reported": false,
+      "water_flow_liters": 0,
+      "status": "FAILED_PUMP_OFF"
+    },
+    "blockchain_log": {
+      "previous_hash": "da39bc76e3627142b0d87486cdfa5b95fe2ac198a82f8a22d6cbbe2d895884c1",
+      "hash": "dd62e0e09600ac1093f7da0190a1fb9a0488fdb6c3dafbf75733d4ff2b316bcc",
+      "onchain": {
+        "tx_hash": "0x6ca85fc900dbab03231d87772e656d9756d3685fc83470acba4fede663716bf5",
+        "block_number": 18,
+        "onchain_index": 16
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:43:52.000Z",
+    "processed_at": "2026-12-11T08:43:52.585Z",
+    "telemetry": {
+      "soil_moisture_percent": 16,
+      "soil_temperature_celsius": 26.4,
+      "air_temperature_celsius": 28.4,
+      "air_humidity_percent": 55.7,
+      "water_ph": 8.2
+    },
+    "decision": "IRRIGATE",
+    "actuator_verification": {
+      "pump_command": "ON",
+      "pump_status_reported": true,
+      "water_flow_liters": 7.7,
+      "status": "VERIFIED"
+    },
+    "blockchain_log": {
+      "previous_hash": "dd62e0e09600ac1093f7da0190a1fb9a0488fdb6c3dafbf75733d4ff2b316bcc",
+      "hash": "7b35873d332cbfcefff6f3043e0b49559dbda20298655248dba465a63da8d846",
+      "onchain": {
+        "tx_hash": "0x04af9cb4976d966315600c6e837f8b0335322c020a6c4104863937faff137ca6",
+        "block_number": 19,
+        "onchain_index": 17
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:43:57.000Z",
+    "processed_at": "2026-12-11T08:43:57.589Z",
+    "telemetry": {
+      "soil_moisture_percent": 58,
+      "soil_temperature_celsius": 29.7,
+      "air_temperature_celsius": 28.5,
+      "air_humidity_percent": 70.2,
+      "water_ph": 8
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 17.4,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "7b35873d332cbfcefff6f3043e0b49559dbda20298655248dba465a63da8d846",
+      "hash": "bc5313282c0ef29e918fd06015874f0c6941d4678c9655e51de812940d5b87c7",
+      "onchain": {
+        "tx_hash": "0xa0d6d55ceef964fba87ab06ca16685ee28303ec8eb7613e250776d4da0216db3",
+        "block_number": 20,
+        "onchain_index": 18
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:44:02.000Z",
+    "processed_at": "2026-12-11T08:44:02.591Z",
+    "telemetry": {
+      "soil_moisture_percent": 24,
+      "soil_temperature_celsius": 31.2,
+      "air_temperature_celsius": 23.2,
+      "air_humidity_percent": 85.1,
+      "water_ph": 5.3
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 19.7,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "bc5313282c0ef29e918fd06015874f0c6941d4678c9655e51de812940d5b87c7",
+      "hash": "dbe924acb6f74699f7b62f42eddc336fab9f46498b8923d26df36637c4149012",
+      "onchain": {
+        "tx_hash": "0xb9db3e31a00ede31d842ee0791ab599758fc3d2874916a4618775301fd1a6f66",
+        "block_number": 21,
+        "onchain_index": 19
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:44:07.000Z",
+    "processed_at": "2026-12-11T08:44:07.601Z",
+    "telemetry": {
+      "soil_moisture_percent": 28,
+      "soil_temperature_celsius": 34.5,
+      "air_temperature_celsius": 25.2,
+      "air_humidity_percent": 84.6,
+      "water_ph": 7.5
+    },
+    "decision": "IRRIGATE",
+    "actuator_verification": {
+      "pump_command": "ON",
+      "pump_status_reported": true,
+      "water_flow_liters": 10.2,
+      "status": "VERIFIED"
+    },
+    "blockchain_log": {
+      "previous_hash": "dbe924acb6f74699f7b62f42eddc336fab9f46498b8923d26df36637c4149012",
+      "hash": "48b2ffaa3cb23f1cbfec7d76dd37e4dab313bf012b6d0de13a9ed0bcd7019a15",
+      "onchain": {
+        "tx_hash": "0x59dfd8d00807613e991cdf138c0bbf1b9ee6e2b4139e19d9ed11021360068339",
+        "block_number": 22,
+        "onchain_index": 20
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:44:12.000Z",
+    "processed_at": "2026-12-11T08:44:12.603Z",
+    "telemetry": {
+      "soil_moisture_percent": 60,
+      "soil_temperature_celsius": 20.2,
+      "air_temperature_celsius": 33.4,
+      "air_humidity_percent": 45.3,
+      "water_ph": 7.5
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": false,
+      "water_flow_liters": 0,
+      "status": "IDLE"
+    },
+    "blockchain_log": {
+      "previous_hash": "48b2ffaa3cb23f1cbfec7d76dd37e4dab313bf012b6d0de13a9ed0bcd7019a15",
+      "hash": "ada599688b1604fc1f892b3c29a9877112d4414768710a29c414d70cd3ffab5b",
+      "onchain": {
+        "tx_hash": "0x563c8959b9bcd8d1cb77b9356c5a926babd011107409b20c1c39016e563111ec",
+        "block_number": 23,
+        "onchain_index": 21
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:44:17.000Z",
+    "processed_at": "2026-12-11T08:44:17.618Z",
+    "telemetry": {
+      "soil_moisture_percent": 29,
+      "soil_temperature_celsius": 24.8,
+      "air_temperature_celsius": 31.5,
+      "air_humidity_percent": 71.5,
+      "water_ph": 6.1
+    },
+    "decision": "IRRIGATE",
+    "actuator_verification": {
+      "pump_command": "ON",
+      "pump_status_reported": false,
+      "water_flow_liters": 0,
+      "status": "FAILED_PUMP_OFF"
+    },
+    "blockchain_log": {
+      "previous_hash": "ada599688b1604fc1f892b3c29a9877112d4414768710a29c414d70cd3ffab5b",
+      "hash": "976fc0537505c9bf73d3b5bc944f70a09ab3e72862e5461670c5442b47785b06",
+      "onchain": {
+        "tx_hash": "0xc1d423060588f3bd0f68ab9458793bedfa856ef5e2328022bec1e06d21d852c2",
+        "block_number": 24,
+        "onchain_index": 22
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:44:22.000Z",
+    "processed_at": "2026-12-11T08:44:22.636Z",
+    "telemetry": {
+      "soil_moisture_percent": 51,
+      "soil_temperature_celsius": 27.1,
+      "air_temperature_celsius": 37.2,
+      "air_humidity_percent": 91.7,
+      "water_ph": 7.9
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 16.2,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "976fc0537505c9bf73d3b5bc944f70a09ab3e72862e5461670c5442b47785b06",
+      "hash": "d3f7bd4384b2316c030378b2539a06b49527f56f0e978e3a146d2ff54338fb70",
+      "onchain": {
+        "tx_hash": "0x45e20b00b6e13df230c90772a09839a51ea94f1541ca0f7edb49aa4e45eada4d",
+        "block_number": 25,
+        "onchain_index": 23
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:44:27.000Z",
+    "processed_at": "2026-12-11T08:44:27.642Z",
+    "telemetry": {
+      "soil_moisture_percent": 16,
+      "soil_temperature_celsius": 28.6,
+      "air_temperature_celsius": 32.3,
+      "air_humidity_percent": 46.6,
+      "water_ph": 8.4
+    },
+    "decision": "IRRIGATE",
+    "actuator_verification": {
+      "pump_command": "ON",
+      "pump_status_reported": true,
+      "water_flow_liters": 17.5,
+      "status": "VERIFIED"
+    },
+    "blockchain_log": {
+      "previous_hash": "d3f7bd4384b2316c030378b2539a06b49527f56f0e978e3a146d2ff54338fb70",
+      "hash": "727287c816443da48bb23e9c82ee4345e42039acf07708fa98d87de2cbed4834",
+      "onchain": {
+        "tx_hash": "0xe0a3960aa361d15c21d2addf99dd94bf4b468125c1494b3ca1705e2472e22405",
+        "block_number": 26,
+        "onchain_index": 24
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:44:32.000Z",
+    "processed_at": "2026-12-11T08:44:32.652Z",
+    "telemetry": {
+      "soil_moisture_percent": 39,
+      "soil_temperature_celsius": 34.3,
+      "air_temperature_celsius": 35.2,
+      "air_humidity_percent": 78,
+      "water_ph": 6.6
+    },
+    "decision": "IRRIGATE",
+    "actuator_verification": {
+      "pump_command": "ON",
+      "pump_status_reported": true,
+      "water_flow_liters": 13.7,
+      "status": "VERIFIED"
+    },
+    "blockchain_log": {
+      "previous_hash": "727287c816443da48bb23e9c82ee4345e42039acf07708fa98d87de2cbed4834",
+      "hash": "f8c4f025736e004896bff57dc06f654da4c6a0f48cc5a62ac8b8ab69543901f1",
+      "onchain": {
+        "tx_hash": "0xfb55471e17f4f16a103e728de4ed076893e910ce1fa6d3694ce7050981f79ce3",
+        "block_number": 27,
+        "onchain_index": 25
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:44:37.000Z",
+    "processed_at": "2026-12-11T08:44:37.656Z",
+    "telemetry": {
+      "soil_moisture_percent": 22,
+      "soil_temperature_celsius": 20.9,
+      "air_temperature_celsius": 35.8,
+      "air_humidity_percent": 65,
+      "water_ph": 5
+    },
+    "decision": "IRRIGATE",
+    "actuator_verification": {
+      "pump_command": "ON",
+      "pump_status_reported": true,
+      "water_flow_liters": 0,
+      "status": "FAILED_NO_FLOW"
+    },
+    "blockchain_log": {
+      "previous_hash": "f8c4f025736e004896bff57dc06f654da4c6a0f48cc5a62ac8b8ab69543901f1",
+      "hash": "7a739780ca171ff135041796d7554b4b2116c2e1170e8d15d00d6ec5c1ba0ec8",
+      "onchain": {
+        "tx_hash": "0x1088a82e66e3caa0ad26d32e8ad03fcf1e01438c74d01d880f8f6e0706cc8aa1",
+        "block_number": 28,
+        "onchain_index": 26
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:44:42.000Z",
+    "processed_at": "2026-12-11T08:44:42.671Z",
+    "telemetry": {
+      "soil_moisture_percent": 70,
+      "soil_temperature_celsius": 21.3,
+      "air_temperature_celsius": 30.4,
+      "air_humidity_percent": 91.7,
+      "water_ph": 6.5
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 19.8,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "7a739780ca171ff135041796d7554b4b2116c2e1170e8d15d00d6ec5c1ba0ec8",
+      "hash": "7a7aee3d83e0b92064163bef1466d0ed696e86e56bf5e8fa46a8a734a4b7b71c",
+      "onchain": {
+        "tx_hash": "0xe18c143d85a4b4dc89b088b83774378506bf19c71681f20e22a8fe5c7508e629",
+        "block_number": 29,
+        "onchain_index": 27
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:44:47.000Z",
+    "processed_at": "2026-12-11T08:44:47.689Z",
+    "telemetry": {
+      "soil_moisture_percent": 49,
+      "soil_temperature_celsius": 28.2,
+      "air_temperature_celsius": 35.7,
+      "air_humidity_percent": 47.9,
+      "water_ph": 6.7
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": false,
+      "water_flow_liters": 0,
+      "status": "IDLE"
+    },
+    "blockchain_log": {
+      "previous_hash": "7a7aee3d83e0b92064163bef1466d0ed696e86e56bf5e8fa46a8a734a4b7b71c",
+      "hash": "8a3c41569969903ba367a62f5058360d4db34200dbc23d6785b1e343aab705a6",
+      "onchain": {
+        "tx_hash": "0xa32a5a3c3c96b6109ac86ce331e6cdf4ef87085c7016ee7c4d64f85ff1649c5c",
+        "block_number": 30,
+        "onchain_index": 28
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:44:52.000Z",
+    "processed_at": "2026-12-11T08:44:52.699Z",
+    "telemetry": {
+      "soil_moisture_percent": 26,
+      "soil_temperature_celsius": 23.1,
+      "air_temperature_celsius": 26.7,
+      "air_humidity_percent": 81.4,
+      "water_ph": 7.7
+    },
+    "decision": "IRRIGATE",
+    "actuator_verification": {
+      "pump_command": "ON",
+      "pump_status_reported": true,
+      "water_flow_liters": 18.4,
+      "status": "VERIFIED"
+    },
+    "blockchain_log": {
+      "previous_hash": "8a3c41569969903ba367a62f5058360d4db34200dbc23d6785b1e343aab705a6",
+      "hash": "9a171f4f45a2dd33d358fb2722cd22929c8ddd4912ca40bd282ee61542ca8489",
+      "onchain": {
+        "tx_hash": "0x69e59fc13a3e3c95a514b3fd7e13c1f63ac31d4d36f616b101a261c834afd220",
+        "block_number": 31,
+        "onchain_index": 29
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:44:57.000Z",
+    "processed_at": "2026-12-11T08:44:57.708Z",
+    "telemetry": {
+      "soil_moisture_percent": 43,
+      "soil_temperature_celsius": 27.5,
+      "air_temperature_celsius": 36.3,
+      "air_humidity_percent": 63.2,
+      "water_ph": 7.4
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 9.5,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "9a171f4f45a2dd33d358fb2722cd22929c8ddd4912ca40bd282ee61542ca8489",
+      "hash": "e987d4bd2536bcd8216ebf7d38a9ba6bd391f08eab885426023bd4fc9614afa6",
+      "onchain": {
+        "tx_hash": "0xc4d524e6c6d9154114dd1a23100849e97234af7975d6e2d53de6bd5a845f21c8",
+        "block_number": 32,
+        "onchain_index": 30
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:45:02.000Z",
+    "processed_at": "2026-12-11T08:45:02.714Z",
+    "telemetry": {
+      "soil_moisture_percent": 56,
+      "soil_temperature_celsius": 30.1,
+      "air_temperature_celsius": 39,
+      "air_humidity_percent": 63.1,
+      "water_ph": 7.3
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": false,
+      "water_flow_liters": 0,
+      "status": "IDLE"
+    },
+    "blockchain_log": {
+      "previous_hash": "e987d4bd2536bcd8216ebf7d38a9ba6bd391f08eab885426023bd4fc9614afa6",
+      "hash": "3f41db467e07c1694bde5f1d34787f7fda771fc17ddd0933d361e97740af57fe",
+      "onchain": {
+        "tx_hash": "0x447cd08e9d5624f903b299435c58643717163e1ba813eb5adab93b46b357c95f",
+        "block_number": 33,
+        "onchain_index": 31
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:45:07.000Z",
+    "processed_at": "2026-12-11T08:45:07.715Z",
+    "telemetry": {
+      "soil_moisture_percent": 57,
+      "soil_temperature_celsius": 24.2,
+      "air_temperature_celsius": 27.1,
+      "air_humidity_percent": 88,
+      "water_ph": 5.1
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 0,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "3f41db467e07c1694bde5f1d34787f7fda771fc17ddd0933d361e97740af57fe",
+      "hash": "18e17dc6694cdca40c4f7ba8eb1e30a813d7b09404eb7f5484fbfb85d08af3b3",
+      "onchain": {
+        "tx_hash": "0x5f963a0e9f4e3c33589722642da38fefaa1895a43585802fb2f3632de5c71172",
+        "block_number": 34,
+        "onchain_index": 32
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:45:12.000Z",
+    "processed_at": "2026-12-11T08:45:12.728Z",
+    "telemetry": {
+      "soil_moisture_percent": 24,
+      "soil_temperature_celsius": 26.7,
+      "air_temperature_celsius": 30.5,
+      "air_humidity_percent": 85.5,
+      "water_ph": 7.2
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": false,
+      "water_flow_liters": 0,
+      "status": "IDLE"
+    },
+    "blockchain_log": {
+      "previous_hash": "18e17dc6694cdca40c4f7ba8eb1e30a813d7b09404eb7f5484fbfb85d08af3b3",
+      "hash": "39193889b36e604a269cf3eb5e8ed281326aa55e9e09596e0f808336d01c3ace",
+      "onchain": {
+        "tx_hash": "0xe8c473f6164c645fe88dfa104776be37a9ecfddaad158291f5fd5201cbb2c464",
+        "block_number": 35,
+        "onchain_index": 33
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:45:17.000Z",
+    "processed_at": "2026-12-11T08:45:17.745Z",
+    "telemetry": {
+      "soil_moisture_percent": 32,
+      "soil_temperature_celsius": 22.2,
+      "air_temperature_celsius": 29.5,
+      "air_humidity_percent": 58.2,
+      "water_ph": 6.3
+    },
+    "decision": "IRRIGATE",
+    "actuator_verification": {
+      "pump_command": "ON",
+      "pump_status_reported": true,
+      "water_flow_liters": 19.5,
+      "status": "VERIFIED"
+    },
+    "blockchain_log": {
+      "previous_hash": "39193889b36e604a269cf3eb5e8ed281326aa55e9e09596e0f808336d01c3ace",
+      "hash": "49600acef04486d2c10810a9c233a41363ef2ffb1f2c7cce4f947fb595d9b165",
+      "onchain": {
+        "tx_hash": "0x76382351017c608c0e475ac7aa4a928297f5781267346575588881a6641dab38",
+        "block_number": 36,
+        "onchain_index": 34
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:45:22.000Z",
+    "processed_at": "2026-12-11T08:45:22.758Z",
+    "telemetry": {
+      "soil_moisture_percent": 43,
+      "soil_temperature_celsius": 22.5,
+      "air_temperature_celsius": 36.6,
+      "air_humidity_percent": 41.5,
+      "water_ph": 5.5
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 7.8,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "49600acef04486d2c10810a9c233a41363ef2ffb1f2c7cce4f947fb595d9b165",
+      "hash": "335954c89655b90149efe3a280c213b59f748684562e07204676aec43a58984a",
+      "onchain": {
+        "tx_hash": "0xd95764eaf2f259124e584829a513fc3762c8f6aca5ebbac1c5e44e2a2889ffe1",
+        "block_number": 37,
+        "onchain_index": 35
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:45:27.000Z",
+    "processed_at": "2026-12-11T08:45:27.834Z",
+    "telemetry": {
+      "soil_moisture_percent": 19,
+      "soil_temperature_celsius": 21.3,
+      "air_temperature_celsius": 41.1,
+      "air_humidity_percent": 42.8,
+      "water_ph": 6.4
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 16.7,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "335954c89655b90149efe3a280c213b59f748684562e07204676aec43a58984a",
+      "hash": "a7bcebf3e858caee3b628588dcd354e4f3b69afc79774c2caba981319901380f",
+      "onchain": {
+        "tx_hash": "0x08af68cfa8c0c6941c69315d40626151a0c3897d6854870e037d46b94114b923",
+        "block_number": 38,
+        "onchain_index": 36
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:45:32.000Z",
+    "processed_at": "2026-12-11T08:45:32.782Z",
+    "telemetry": {
+      "soil_moisture_percent": 58,
+      "soil_temperature_celsius": 25.2,
+      "air_temperature_celsius": 41.9,
+      "air_humidity_percent": 49.4,
+      "water_ph": 5.7
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 17.2,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "a7bcebf3e858caee3b628588dcd354e4f3b69afc79774c2caba981319901380f",
+      "hash": "146f5e5f13b4144d71ecaad8dc11fba7db8e42410dcc4c38bf7792db5ec04089",
+      "onchain": {
+        "tx_hash": "0xdfe8ee12003338762f047615e1f8a74fe624293a2f2843045218a7209d554f21",
+        "block_number": 39,
+        "onchain_index": 37
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:45:37.000Z",
+    "processed_at": "2026-12-11T08:45:37.799Z",
+    "telemetry": {
+      "soil_moisture_percent": 18,
+      "soil_temperature_celsius": 31.1,
+      "air_temperature_celsius": 39.5,
+      "air_humidity_percent": 75.9,
+      "water_ph": 8.4
+    },
+    "decision": "REJECTED_BY_MULTISIG",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": false,
+      "water_flow_liters": 0,
+      "status": "IDLE"
+    },
+    "blockchain_log": {
+      "previous_hash": "146f5e5f13b4144d71ecaad8dc11fba7db8e42410dcc4c38bf7792db5ec04089",
+      "hash": "d265347a429ef7f08712663f938c274f6bb98ae933d083c3e19b85f7cd4f1983",
+      "onchain": {
+        "tx_hash": "0x4580943d6aa7f2d1c1b76ea4695d1b7188dbafb2d5a395019b146f736036c630",
+        "block_number": 40,
+        "onchain_index": 38
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:45:42.000Z",
+    "processed_at": "2026-12-11T08:45:42.821Z",
+    "telemetry": {
+      "soil_moisture_percent": 34,
+      "soil_temperature_celsius": 27.9,
+      "air_temperature_celsius": 24.8,
+      "air_humidity_percent": 94.4,
+      "water_ph": 8.2
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": false,
+      "water_flow_liters": 0,
+      "status": "IDLE"
+    },
+    "blockchain_log": {
+      "previous_hash": "d265347a429ef7f08712663f938c274f6bb98ae933d083c3e19b85f7cd4f1983",
+      "hash": "f7c6260d9418b98761a520a3ffd04aba05228662ac65e4e33f7973b68474cb22",
+      "onchain": {
+        "tx_hash": "0xa3672ad85edfff31ecf543b3b21187611d20f2c11f380d7e5b91017798c089e7",
+        "block_number": 41,
+        "onchain_index": 39
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:45:47.000Z",
+    "processed_at": "2026-12-11T08:45:47.838Z",
+    "telemetry": {
+      "soil_moisture_percent": 28,
+      "soil_temperature_celsius": 22.2,
+      "air_temperature_celsius": 31.5,
+      "air_humidity_percent": 75.5,
+      "water_ph": 6.6
+    },
+    "decision": "IRRIGATE",
+    "actuator_verification": {
+      "pump_command": "ON",
+      "pump_status_reported": true,
+      "water_flow_liters": 16.4,
+      "status": "VERIFIED"
+    },
+    "blockchain_log": {
+      "previous_hash": "f7c6260d9418b98761a520a3ffd04aba05228662ac65e4e33f7973b68474cb22",
+      "hash": "45b7672bc826b9ad7c1f8f06c54916d5ce9eeccd40e20b84b669fb81ddceb81a",
+      "onchain": {
+        "tx_hash": "0xf178c134eb4bfeefdd50834b5f0a41d0659ea6cc9af0c24f98d11a93d4a6b5c5",
+        "block_number": 42,
+        "onchain_index": 40
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:45:52.000Z",
+    "processed_at": "2026-12-11T08:45:52.848Z",
+    "telemetry": {
+      "soil_moisture_percent": 34,
+      "soil_temperature_celsius": 22.9,
+      "air_temperature_celsius": 22.3,
+      "air_humidity_percent": 43.4,
+      "water_ph": 7.5
+    },
+    "decision": "IRRIGATE",
+    "actuator_verification": {
+      "pump_command": "ON",
+      "pump_status_reported": true,
+      "water_flow_liters": 11.5,
+      "status": "VERIFIED"
+    },
+    "blockchain_log": {
+      "previous_hash": "45b7672bc826b9ad7c1f8f06c54916d5ce9eeccd40e20b84b669fb81ddceb81a",
+      "hash": "96c5f3ad45d4db063fc06bfb9df66c1fe016b80503459c07fa4748ac8df6e8f7",
+      "onchain": {
+        "tx_hash": "0x1be4114c6a67d9c8932ae003dd0882626446a1a367e38c6308656c3cdbf659f4",
+        "block_number": 43,
+        "onchain_index": 41
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:45:57.000Z",
+    "processed_at": "2026-12-11T08:45:57.875Z",
+    "telemetry": {
+      "soil_moisture_percent": 69,
+      "soil_temperature_celsius": 22.6,
+      "air_temperature_celsius": 38.7,
+      "air_humidity_percent": 44.7,
+      "water_ph": 5.5
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": false,
+      "water_flow_liters": 0,
+      "status": "IDLE"
+    },
+    "blockchain_log": {
+      "previous_hash": "96c5f3ad45d4db063fc06bfb9df66c1fe016b80503459c07fa4748ac8df6e8f7",
+      "hash": "64a59878ca95a59af9728f5a5d44e5dc6b6c14820fbdeed13f7127d0e4b97142",
+      "onchain": {
+        "tx_hash": "0x412f38bddb6bb716a87b56eaffbd95e0469d297466022d331cf872c1a11736a9",
+        "block_number": 44,
+        "onchain_index": 42
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:46:02.000Z",
+    "processed_at": "2026-12-11T08:46:02.954Z",
+    "telemetry": {
+      "soil_moisture_percent": 17,
+      "soil_temperature_celsius": 23.9,
+      "air_temperature_celsius": 22.1,
+      "air_humidity_percent": 73.6,
+      "water_ph": 5.5
+    },
+    "decision": "REJECTED_BY_MULTISIG",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 12.5,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "64a59878ca95a59af9728f5a5d44e5dc6b6c14820fbdeed13f7127d0e4b97142",
+      "hash": "6ff409b5358616d5dfb0b2a44931be9c9a6672885111bfec0b2ce1ca2b62bfde",
+      "onchain": {
+        "tx_hash": "0xe7f2426d6fbc58aeabd507da991e8493e9f7891bc64b55964251722b84b4a181",
+        "block_number": 45,
+        "onchain_index": 43
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:46:07.000Z",
+    "processed_at": "2026-12-11T08:46:07.910Z",
+    "telemetry": {
+      "soil_moisture_percent": 66,
+      "soil_temperature_celsius": 25.2,
+      "air_temperature_celsius": 37.1,
+      "air_humidity_percent": 81.4,
+      "water_ph": 8.3
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 11.3,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "6ff409b5358616d5dfb0b2a44931be9c9a6672885111bfec0b2ce1ca2b62bfde",
+      "hash": "8b18fdd497b62c85d866e8e19aed9d77a17b1651335d2e67356062a223144eed",
+      "onchain": {
+        "tx_hash": "0x7e5b479acba280d00f547ba03419a11597a27a287028c53df9c95d1ae379950c",
+        "block_number": 46,
+        "onchain_index": 44
+      }
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:46:12.000Z",
+    "processed_at": "2026-12-11T08:46:12.927Z",
+    "telemetry": {
+      "soil_moisture_percent": 34,
+      "soil_temperature_celsius": 21.4,
+      "air_temperature_celsius": 23.2,
+      "air_humidity_percent": 76.2,
+      "water_ph": 8.1
+    },
+    "decision": "IRRIGATE",
+    "actuator_verification": {
+      "pump_command": "ON",
+      "pump_status_reported": true,
+      "water_flow_liters": 15.2,
+      "status": "VERIFIED"
+    },
+    "blockchain_log": {
+      "previous_hash": "8b18fdd497b62c85d866e8e19aed9d77a17b1651335d2e67356062a223144eed",
+      "hash": "b8ddf68a182b1a7b66ab64873dc30fd61b4407da913eec5fec99ab18d74e66ab"
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:46:17.000Z",
+    "processed_at": "2026-12-11T08:46:17.945Z",
+    "telemetry": {
+      "soil_moisture_percent": 15,
+      "soil_temperature_celsius": 34.1,
+      "air_temperature_celsius": 23,
+      "air_humidity_percent": 93.8,
+      "water_ph": 6.6
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": false,
+      "water_flow_liters": 0,
+      "status": "IDLE"
+    },
+    "blockchain_log": {
+      "previous_hash": "b8ddf68a182b1a7b66ab64873dc30fd61b4407da913eec5fec99ab18d74e66ab",
+      "hash": "a175f41575d07afad963f7fbcd401ad7e9028636b93551e288fe240674c27d53"
+    }
+  },
+  {
+    "device_id": "ESP32_NODE_01",
+    "sensor_timestamp": "2026-12-11T08:46:22.000Z",
+    "processed_at": "2026-12-11T08:46:22.879Z",
+    "telemetry": {
+      "soil_moisture_percent": 45,
+      "soil_temperature_celsius": 20.6,
+      "air_temperature_celsius": 25.3,
+      "air_humidity_percent": 72.3,
+      "water_ph": 6.9
+    },
+    "decision": "STANDBY",
+    "actuator_verification": {
+      "pump_command": "OFF",
+      "pump_status_reported": true,
+      "water_flow_liters": 19.9,
+      "status": "ANOMALY_PUMP_ON_WITHOUT_APPROVAL"
+    },
+    "blockchain_log": {
+      "previous_hash": "a175f41575d07afad963f7fbcd401ad7e9028636b93551e288fe240674c27d53",
+      "hash": "9cc478578caba0c14a16d6660545e84f2400f480733d92dd632eeebef7a73b95"
+    }
   }
 ]

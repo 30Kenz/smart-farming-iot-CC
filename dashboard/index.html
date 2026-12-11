@@ -7,87 +7,41 @@
 <style>
   :root {
     color-scheme: light;
-    --page: #f9f9f9;
-    --surface: #ffffff;
-    --ink: #191919;
-    --ink-2: #666666;
-    --grid: #e7e7e7;
-    --axis: #c2c2c2;
-    --border: rgba(11, 11, 11, 0.10);
-    --wash: rgba(11, 11, 11, 0.04);
-    --s1: #257de0;
-    --s2: #f47230;
-    --s3: #00b894;
-    --good: #0aac23;
-    --warning: #fbb315;
-    --serious: #f18a59;
-    --critical: #dc3c3d;
-    --neutral: #9a9a9a;
-    --success-ink: #006c10;
+    --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666;
+    --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11, 11, 11, 0.10); --wash: rgba(11, 11, 11, 0.04);
+    --s1: #257de0; --s2: #f47230; --s3: #00b894;
+    --good: #0aac23; --warning: #fbb315; --serious: #f18a59; --critical: #dc3c3d; --neutral: #9a9a9a;
   }
   @media (prefers-color-scheme: dark) {
     :root {
       color-scheme: dark;
-      --page: #0b0b0b;
-      --surface: #191919;
-      --ink: #efefef;
-      --ink-2: #9c9c9c;
-      --grid: #303030;
-      --axis: #474747;
-      --border: rgba(255, 255, 255, 0.10);
-      --wash: rgba(255, 255, 255, 0.05);
-      --s1: #338ced;
-      --s2: #e76624;
-      --s3: #00a888;
-      --neutral: #6f6f6f;
-      --success-ink: #53c556;
+      --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+      --grid: #303030; --axis: #474747; --border: rgba(255, 255, 255, 0.10); --wash: rgba(255, 255, 255, 0.05);
+      --s1: #338ced; --s2: #e76624; --s3: #00a888; --neutral: #6f6f6f;
     }
   }
-
   * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--page);
-    color: var(--ink);
-    font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
-  }
+  body { margin: 0; background: var(--page); color: var(--ink); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
   .wrap { max-width: 1240px; margin: 0 auto; padding: 24px 20px 48px; }
-
-  header.top {
-    display: flex; flex-wrap: wrap; gap: 12px 24px;
-    align-items: flex-end; justify-content: space-between;
-    margin-bottom: 20px;
-  }
+  header.top { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: flex-end; justify-content: space-between; margin-bottom: 20px; }
   h1 { font-size: 22px; font-weight: 600; margin: 0; letter-spacing: -0.01em; }
   .sub { color: var(--ink-2); margin: 2px 0 0; }
   h2 { font-size: 15px; font-weight: 600; margin: 0 0 2px; }
   .hint { color: var(--ink-2); font-size: 13px; margin: 0 0 12px; }
   section { margin-top: 28px; }
-
   .pills { display: flex; flex-wrap: wrap; gap: 8px; }
-  .pill {
-    display: inline-flex; align-items: center; gap: 8px;
-    background: var(--surface); border: 1px solid var(--border);
-    border-radius: 999px; padding: 6px 12px; font-size: 13px;
-  }
+  .pill { display: inline-flex; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; font-size: 13px; }
   .pill .k { color: var(--ink-2); }
-  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--neutral); flex: none; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--neutral); flex: none; position: relative; }
+  .dot.live::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid var(--good); animation: pulse 1.8s ease-out infinite; }
+  @keyframes pulse { 0% { transform: scale(.5); opacity: .9; } 100% { transform: scale(1.5); opacity: 0; } }
   .mono { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 12px; }
-
-  .card {
-    background: var(--surface); border: 1px solid var(--border);
-    border-radius: 12px; padding: 16px;
-  }
-
-  /* Kondisi terkini */
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
   .now { display: grid; grid-template-columns: minmax(260px, 1.3fr) 3fr; gap: 12px; }
   .hero .label { color: var(--ink-2); }
   .hero .value { font-size: 56px; font-weight: 600; line-height: 1.05; margin: 6px 0 10px; }
   .hero .value small { font-size: 24px; font-weight: 500; color: var(--ink-2); margin-left: 2px; }
-  .decision {
-    display: inline-flex; align-items: center; gap: 8px;
-    border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; font-weight: 500;
-  }
+  .decision { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; font-weight: 500; }
   .decision .swatch { width: 10px; height: 10px; border-radius: 3px; }
   .hero .meta { color: var(--ink-2); font-size: 13px; margin-top: 10px; }
   .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
@@ -95,33 +49,16 @@
   .tile .value { font-size: 26px; font-weight: 600; margin: 4px 0 6px; }
   .tile .value small { font-size: 14px; font-weight: 500; color: var(--ink-2); margin-left: 2px; }
   .state { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink-2); }
-  .icon {
-    display: inline-grid; place-items: center; flex: none;
-    width: 16px; height: 16px; border-radius: 50%;
-    font-size: 11px; font-weight: 700; color: #fff; background: var(--neutral); line-height: 1;
-  }
-  .icon.good { background: var(--good); }
-  .icon.warning { background: var(--warning); color: #0b0b0b; }
-  .icon.serious { background: var(--serious); color: #0b0b0b; }
-  .icon.critical { background: var(--critical); }
-
-  /* Filter */
-  .filters {
-    display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px;
-    margin-top: 28px;
-  }
+  .icon { display: inline-grid; place-items: center; flex: none; width: 16px; height: 16px; border-radius: 50%; font-size: 11px; font-weight: 700; color: #fff; background: var(--neutral); line-height: 1; }
+  .icon.good { background: var(--good); } .icon.warning { background: var(--warning); color: #0b0b0b; }
+  .icon.serious { background: var(--serious); color: #0b0b0b; } .icon.critical { background: var(--critical); }
+  .filters { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 28px; }
   .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--surface); }
-  .seg button {
-    font: inherit; color: var(--ink); background: transparent; border: 0;
-    padding: 6px 12px; cursor: pointer; border-right: 1px solid var(--border);
-  }
-  .seg button:last-child { border-right: 0; }
-  .seg button:hover { background: var(--wash); }
+  .seg button { font: inherit; color: var(--ink); background: transparent; border: 0; padding: 6px 12px; cursor: pointer; border-right: 1px solid var(--border); }
+  .seg button:last-child { border-right: 0; } .seg button:hover { background: var(--wash); }
   .seg button[aria-pressed="true"] { background: var(--ink); color: var(--surface); font-weight: 600; }
   label.check { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-2); cursor: pointer; }
   .filters .k { color: var(--ink-2); }
-
-  /* Grafik */
   .charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
   .chart-card h3 { font-size: 14px; font-weight: 600; margin: 0; }
   .chart-card .cap { color: var(--ink-2); font-size: 12px; margin: 0 0 6px; }
@@ -131,83 +68,76 @@
   .tick { fill: var(--ink-2); font-size: 11px; font-variant-numeric: tabular-nums; }
   .zone-label { fill: var(--ink-2); font-size: 11px; paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; }
   .end-label { fill: var(--ink); font-size: 12px; font-weight: 600; }
-  .tip {
-    position: absolute; pointer-events: none; z-index: 5;
-    background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
-    padding: 8px 10px; font-size: 12px; min-width: 140px; display: none;
-  }
-  .tip strong { display: block; font-size: 15px; }
+  .tip, .float-tip { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.12); padding: 8px 10px; font-size: 12px; }
+  .tip { position: absolute; pointer-events: none; z-index: 5; min-width: 140px; display: none; }
+  .tip strong, .float-tip strong { display: block; font-size: 15px; }
   .tip .row { display: flex; align-items: center; gap: 6px; color: var(--ink-2); }
   .tip .key { width: 12px; height: 2px; border-radius: 1px; background: var(--s1); }
-
-  /* Ringkasan keputusan & aktuator */
+  .float-tip { position: fixed; pointer-events: none; z-index: 20; display: none; }
+  .float-tip span { color: var(--ink-2); }
   .three { display: grid; grid-template-columns: 1.4fr 1.4fr 1fr; gap: 12px; margin-top: 12px; }
   .segbar { display: flex; gap: 2px; height: 28px; margin: 12px 0 10px; }
-  .segbar .part {
-    min-width: 0; border-radius: 4px; color: #fff; font-size: 12px; font-weight: 600;
-    display: flex; align-items: center; padding-left: 8px; white-space: nowrap; outline: none; cursor: default;
-  }
+  .segbar .part { min-width: 0; border-radius: 4px; color: #fff; font-size: 12px; font-weight: 600; display: flex; align-items: center; padding-left: 8px; white-space: nowrap; outline: none; cursor: default; }
   .segbar .part:hover, .segbar .part:focus-visible { filter: brightness(1.12); }
   .legend { display: flex; flex-direction: column; gap: 6px; font-size: 13px; }
   .legend .item { display: flex; align-items: center; gap: 8px; }
-  .legend .sw { width: 10px; height: 10px; border-radius: 3px; flex: none; }
-  .legend .name { flex: 1; }
+  .legend .sw { width: 10px; height: 10px; border-radius: 3px; flex: none; } .legend .name { flex: 1; }
   .legend .num, .act .num { font-variant-numeric: tabular-nums; color: var(--ink-2); }
   .act { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
   .act .row { display: grid; grid-template-columns: 16px 1fr auto; gap: 8px; align-items: center; font-size: 13px; }
   .act .bar { grid-column: 2 / 4; height: 8px; border-radius: 999px; background: var(--wash); overflow: hidden; }
   .act .bar span { display: block; height: 100%; border-radius: 999px; }
-  .big { font-size: 30px; font-weight: 600; margin: 8px 0 2px; }
-  .big small { font-size: 15px; color: var(--ink-2); font-weight: 500; }
-
-  /* Keaslian */
+  .big { font-size: 30px; font-weight: 600; margin: 8px 0 2px; } .big small { font-size: 15px; color: var(--ink-2); font-weight: 500; }
   .integrity-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
-  button.primary {
-    font: inherit; font-weight: 600; cursor: pointer;
-    background: var(--ink); color: var(--surface); border: 0; border-radius: 8px; padding: 8px 14px;
-  }
-  button.primary:disabled { opacity: 0.5; cursor: progress; }
+  button.primary { font: inherit; font-weight: 600; cursor: pointer; background: var(--ink); color: var(--surface); border: 0; border-radius: 8px; padding: 8px 14px; }
+  button.primary:disabled { opacity: .5; cursor: progress; }
   .counts { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin-top: 14px; }
   .count { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
-  .count .n { font-size: 24px; font-weight: 600; margin-top: 2px; }
-  .count .desc { color: var(--ink-2); font-size: 12px; }
+  .count .n { font-size: 24px; font-weight: 600; margin-top: 2px; } .count .desc { color: var(--ink-2); font-size: 12px; }
   .problems { margin: 14px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
   .problems li { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; }
   .note { margin-top: 14px; padding: 10px 12px; border-radius: 8px; background: var(--wash); color: var(--ink-2); font-size: 13px; }
   .note code { font-size: 12px; }
-
-  /* Tabel */
   .table-scroll { overflow-x: auto; margin-top: 12px; }
   table { width: 100%; border-collapse: collapse; font-size: 13px; }
   th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--grid); white-space: nowrap; }
   th { color: var(--ink-2); font-weight: 500; font-size: 12px; }
-  td.num { text-align: right; font-variant-numeric: tabular-nums; }
-  th.num { text-align: right; }
+  tbody tr:hover { background: var(--wash); }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; } th.num { text-align: right; }
   .cell-state { display: inline-flex; align-items: center; gap: 6px; }
-
-  .float-tip {
-    position: fixed; pointer-events: none; z-index: 20; display: none;
-    background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12); padding: 8px 10px; font-size: 12px;
-  }
-  .float-tip strong { display: block; font-size: 15px; }
-  .float-tip span { color: var(--ink-2); }
-
   .empty { padding: 28px; text-align: center; color: var(--ink-2); }
-  .stale { opacity: 0.55; transition: opacity 0.2s; }
+  .stale { opacity: .55; transition: opacity .2s; }
+  @media (max-width: 900px) { .now, .three, .charts { grid-template-columns: 1fr; } }
+  @media (prefers-reduced-motion: reduce) { .dot.live::after { animation: none; } }
 
-  @media (max-width: 900px) {
-    .now, .three, .charts { grid-template-columns: 1fr; }
-  }
+  body { background: radial-gradient(700px 300px at 0 -5%, color-mix(in srgb, var(--s3) 10%, transparent), transparent), var(--page); }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .logo { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: linear-gradient(135deg, var(--s3), var(--s1)); box-shadow: 0 6px 14px -6px var(--s3); }
+  .logo svg { width: 22px; height: 22px; }
+  .pill { box-shadow: 0 1px 2px rgba(0,0,0,.05); }
+  .card { border-radius: 14px; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 6px 18px -10px rgba(0,0,0,.25); transition: border-color .2s; animation: rise .4s both; }
+  .card:hover { border-color: color-mix(in srgb, var(--ink) 20%, transparent); }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .hero { background: linear-gradient(180deg, color-mix(in srgb, var(--tone, var(--good)) 10%, var(--surface)), var(--surface) 75%); }
+  .mbar { position: relative; height: 8px; border-radius: 999px; background: var(--wash); margin: 0 0 14px; }
+  .mbar .fill { display: block; height: 100%; border-radius: 999px; width: 0; transition: width .6s, background .3s; }
+  .mbar i { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--ink-2); opacity: .45; }
+  .tile { border-top: 3px solid var(--accent, var(--neutral)); }
+  .seg button { transition: background .15s; }
+  button.primary { transition: transform .15s, opacity .15s; } button.primary:hover { transform: translateY(-1px); }
+  th { position: sticky; top: 0; background: var(--surface); }
+  @media (prefers-reduced-motion: reduce) { .card { animation: none; } }
 </style>
 </head>
 <body>
 <div class="wrap" id="app">
   <header class="top">
-    <div>
-      <h1>Smart Irrigation Dashboard</h1>
-      <p class="sub" id="subtitle">Data sensor dari gateway.js, dengan hash yang dicatat ke blockchain FarmData</p>
+    <div class="brand">
+      <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.5c3.5 4.2 6 7.3 6 10.7A6 6 0 0 1 6 13.2C6 9.8 8.5 6.7 12 2.5z"/></svg></div>
+      <div>
+        <h1>Smart Irrigation Dashboard</h1>
+        <p class="sub" id="subtitle">Data sensor dari gateway.js, dengan hash yang dicatat ke blockchain FarmData</p>
+      </div>
     </div>
     <div class="pills">
       <span class="pill" id="pill-gateway"><span class="dot"></span><span class="k">Gateway</span><span class="v">Memuat…</span></span>
@@ -220,12 +150,12 @@
   </div>
 
   <div id="content">
-    <!-- Kondisi terkini -->
     <section style="margin-top:0">
       <div class="now">
         <div class="card hero">
           <div class="label">Kelembapan tanah saat ini</div>
           <div class="value" id="hero-value">–</div>
+          <div class="mbar" aria-hidden="true"><span class="fill" id="mfill"></span><i style="left:25%"></i><i style="left:40%"></i></div>
           <div class="decision" id="hero-decision"><span class="swatch"></span><span class="text">–</span></div>
           <div class="meta" id="hero-meta"></div>
         </div>
@@ -233,7 +163,6 @@
       </div>
     </section>
 
-    <!-- Filter -->
     <div class="filters">
       <span class="k">Rentang data</span>
       <div class="seg" id="range" role="group" aria-label="Jumlah data terakhir">
@@ -245,10 +174,8 @@
       <label class="check"><input type="checkbox" id="auto" checked> Perbarui otomatis tiap 3 detik</label>
     </div>
 
-    <!-- Grafik -->
     <section style="margin-top:12px" id="scoped">
       <div class="charts" id="charts"></div>
-
       <div class="three">
         <div class="card">
           <h2>Keputusan irigasi</h2>
@@ -270,7 +197,6 @@
       </div>
     </section>
 
-    <!-- Keaslian data -->
     <section>
       <div class="card">
         <div class="integrity-head">
@@ -292,20 +218,17 @@
       </div>
     </section>
 
-    <!-- Tabel -->
     <section>
       <div class="card">
         <h2>Data terbaru</h2>
         <p class="hint" style="margin:0" id="table-hint"></p>
         <div class="table-scroll">
           <table>
-            <thead>
-              <tr>
-                <th>#</th><th>Waktu</th>
-                <th class="num">Tanah %</th><th class="num">Suhu udara °C</th><th class="num">Lembap udara %</th><th class="num">pH air</th>
-                <th>Keputusan</th><th>Aktuator</th><th>Hash</th><th class="num">Blok</th><th>Keaslian</th>
-              </tr>
-            </thead>
+            <thead><tr>
+              <th>#</th><th>Waktu</th>
+              <th class="num">Tanah %</th><th class="num">Suhu udara °C</th><th class="num">Lembap udara %</th><th class="num">pH air</th>
+              <th>Keputusan</th><th>Aktuator</th><th>Hash</th><th class="num">Blok</th><th>Keaslian</th>
+            </tr></thead>
             <tbody id="rows"></tbody>
           </table>
         </div>
@@ -318,13 +241,8 @@
 <script>
 (() => {
   "use strict";
-
-  // ---------- Aturan (sama dengan RULES di gateway.js) ----------
   const RULES = { MAX_AIR_TEMP: 40, MIN_SOIL: 40, CRITICAL_SOIL: 25, RAIN_HUMIDITY: 85, PH_MIN: 5.5, PH_MAX: 7.5 };
-  const LIVE_SECONDS = 15;
-  const POLL_MS = 3000;
-  const VERIFY_MS = 15000;
-  const TABLE_ROWS = 25;
+  const LIVE_SECONDS = 15, POLL_MS = 3000, VERIFY_MS = 15000, TABLE_ROWS = 25;
 
   const DECISIONS = {
     IRRIGATE: { label: "Irigasi (pompa ON)", color: "var(--s1)" },
@@ -349,34 +267,30 @@
   const INTEGRITY_ORDER = ["ASLI", "DIUBAH", "RANTAI_PUTUS", "TIDAK_BISA_DICEK", "VALID_LOKAL", "BUKAN_DATA_GATEWAY"];
 
   const CHARTS = [
-    { key: "soil", title: "Kelembapan tanah", unit: "%", decimals: 0, domain: [0, 100], ticks: [0, 25, 50, 75, 100],
+    { key: "soil", title: "Kelembapan tanah", unit: "%", decimals: 0, domain: [0, 100], ticks: [0, 25, 50, 75, 100], color: "var(--s1)",
       get: (r) => r.telemetry.soil_moisture_percent,
       zones: [
         { from: 0, to: RULES.CRITICAL_SOIL, tone: "critical", label: "Kritis < 25% (perlu multi-sig)" },
         { from: RULES.CRITICAL_SOIL, to: RULES.MIN_SOIL, tone: "warning", label: "Kering < 40%" },
-      ],
-      cap: "Di bawah 40% gateway memutuskan irigasi" },
-    { key: "temp", title: "Suhu udara", unit: "°C", decimals: 1, domain: [15, 45], ticks: [15, 25, 35, 45],
+      ], cap: "Di bawah 40% gateway memutuskan irigasi" },
+    { key: "temp", title: "Suhu udara", unit: "°C", decimals: 1, domain: [15, 45], ticks: [15, 25, 35, 45], color: "var(--s1)",
       get: (r) => r.telemetry.air_temperature_celsius,
       zones: [{ from: RULES.MAX_AIR_TEMP, to: 45, tone: "critical", label: "≥ 40°C pompa ditahan" }],
       cap: "Pompa hanya boleh menyala di bawah 40°C" },
-    { key: "hum", title: "Kelembapan udara", unit: "%", decimals: 1, domain: [30, 100], ticks: [30, 50, 70, 90],
+    { key: "hum", title: "Kelembapan udara", unit: "%", decimals: 1, domain: [30, 100], ticks: [30, 50, 70, 90], color: "var(--s1)",
       get: (r) => r.telemetry.air_humidity_percent,
       zones: [{ from: RULES.RAIN_HUMIDITY, to: 100, tone: "warning", label: "≥ 85% dianggap hujan" }],
       cap: "Saat dianggap hujan, irigasi tidak dijalankan" },
-    { key: "ph", title: "pH air", unit: "", decimals: 1, domain: [4, 9], ticks: [4, 5, 6, 7, 8, 9],
+    { key: "ph", title: "pH air", unit: "", decimals: 1, domain: [4, 9], ticks: [4, 5, 6, 7, 8, 9], color: "var(--s1)",
       get: (r) => r.telemetry.water_ph,
       zones: [
         { from: 4, to: RULES.PH_MIN, tone: "warning", label: "Terlalu asam" },
         { from: RULES.PH_MAX, to: 9, tone: "warning", label: "Terlalu basa" },
-      ],
-      cap: "Rentang aman 5,5 – 7,5 (hanya peringatan)" },
+      ], cap: "Rentang aman 5,5 – 7,5 (hanya peringatan)" },
   ];
 
   const state = { limit: 60, data: null, verify: null, hover: null, hoverChart: null, auto: true, loading: false };
-  const charts = {}; // key → geometri & elemen untuk crosshair
-
-  // ---------- Helper ----------
+  const charts = {};
   const $ = (id) => document.getElementById(id);
   function h(tag, props, ...kids) {
     const n = document.createElement(tag);
@@ -396,8 +310,7 @@
     if (text != null) n.textContent = text;
     return n;
   }
-  const fmt = (v, d = 1) => (v == null || Number.isNaN(v)) ? "–" :
-    Number(v).toLocaleString("id-ID", { minimumFractionDigits: d, maximumFractionDigits: d });
+  const fmt = (v, d = 1) => (v == null || Number.isNaN(v)) ? "–" : Number(v).toLocaleString("id-ID", { minimumFractionDigits: d, maximumFractionDigits: d });
   const fmtInt = (v) => Number(v).toLocaleString("id-ID");
   const time = (iso) => new Date(iso).toLocaleTimeString("id-ID", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
   const dateTime = (iso) => new Date(iso).toLocaleString("id-ID", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", second: "2-digit" });
@@ -409,7 +322,7 @@
     if (sec < 86400) return Math.round(sec / 3600) + " jam lalu";
     return Math.round(sec / 86400) + " hari lalu";
   }
-  const icon = (meta) => h("span", { class: "icon " + meta.tone, "aria-hidden": "true", text: meta.icon });
+  const icon = (m) => h("span", { class: "icon " + m.tone, "aria-hidden": "true", text: m.icon });
   const shortHash = (x) => x ? x.slice(0, 10) + "…" : "–";
 
   const floatTip = $("float-tip");
@@ -418,29 +331,25 @@
     floatTip.append(h("strong", { text: strong }), h("span", { text: sub }));
     floatTip.style.display = "block";
     const r = floatTip.getBoundingClientRect();
-    const x = Math.min(ev.clientX + 14, window.innerWidth - r.width - 8);
-    const y = Math.max(ev.clientY - r.height - 10, 8);
-    floatTip.style.left = x + "px";
-    floatTip.style.top = y + "px";
+    floatTip.style.left = Math.min(ev.clientX + 14, window.innerWidth - r.width - 8) + "px";
+    floatTip.style.top = Math.max(ev.clientY - r.height - 10, 8) + "px";
   }
   const hideFloat = () => { floatTip.style.display = "none"; };
 
-  // ---------- Status di header ----------
-  function setPill(id, tone, text, title) {
-    const p = $(id);
-    p.querySelector(".dot").style.background = tone ? `var(--${tone})` : "var(--neutral)";
+  function setPill(id, tone, text, title, live) {
+    const p = $(id), d = p.querySelector(".dot");
+    d.style.background = tone ? `var(--${tone})` : "var(--neutral)";
+    d.classList.toggle("live", !!live);
     p.querySelector(".v").textContent = text;
     p.title = title || "";
   }
   function renderStatus() {
-    const d = state.data;
-    const last = d.records[d.records.length - 1];
+    const d = state.data, last = d.records[d.records.length - 1];
     if (!last) setPill("pill-gateway", null, "Belum ada data");
     else {
       const sec = (new Date(d.serverTime) - new Date(last.processed_at)) / 1000;
-      if (sec <= LIVE_SECONDS) setPill("pill-gateway", "good", "Live · " + ago(last.processed_at, d.serverTime));
-      else setPill("pill-gateway", "warning", "Tidak ada data baru · " + ago(last.processed_at, d.serverTime),
-        "Cek apakah npm run gateway dan npm run sensor masih jalan");
+      if (sec <= LIVE_SECONDS) setPill("pill-gateway", "good", "Live · " + ago(last.processed_at, d.serverTime), "", true);
+      else setPill("pill-gateway", "warning", "Tidak ada data baru · " + ago(last.processed_at, d.serverTime), "Cek apakah npm run gateway dan npm run sensor masih jalan");
     }
     const c = d.chain;
     if (c.connected) {
@@ -449,7 +358,6 @@
     } else setPill("pill-chain", "critical", "Tidak aktif", c.error || "");
   }
 
-  // ---------- Kondisi terkini ----------
   function evalTile(kind, v) {
     switch (kind) {
       case "temp": return v < RULES.MAX_AIR_TEMP ? ["good", "✓", "Aman untuk pompa"] : ["critical", "✕", "Terlalu panas, pompa ditahan"];
@@ -459,28 +367,31 @@
     }
   }
   function tile(label, value, unit, st) {
-    return h("div", { class: "card tile" },
+    return h("div", { class: "card tile", style: `--accent:var(--${st[0]})` },
       h("div", { class: "label", text: label }),
       h("div", { class: "value" }, value, unit ? h("small", { text: unit }) : null),
       h("div", { class: "state" }, h("span", { class: "icon " + st[0], "aria-hidden": "true", text: st[1] }), st[2]));
   }
+
   function renderLatest() {
-    const d = state.data;
-    const r = d.records[d.records.length - 1];
-    const t = r.telemetry;
+    const d = state.data, r = d.records[d.records.length - 1], t = r.telemetry;
     const hv = $("hero-value");
     hv.textContent = "";
     hv.append(fmt(t.soil_moisture_percent, 0), h("small", { text: "%" }));
 
     const dec = DECISIONS[r.decision] || { label: r.decision, color: "var(--neutral)" };
+    const sp = t.soil_moisture_percent, tone = sp < RULES.CRITICAL_SOIL ? "critical" : sp < RULES.MIN_SOIL ? "warning" : "good";
+    $("mfill").style.width = Math.min(Math.max(sp, 0), 100) + "%";
+    $("mfill").style.background = `var(--${tone})`;
+    document.querySelector(".hero").style.setProperty("--tone", `var(--${tone})`);
     const hd = $("hero-decision");
     hd.querySelector(".swatch").style.background = dec.color;
     hd.querySelector(".text").textContent = "Keputusan: " + dec.label;
 
-    let soilNote = "Tanah cukup lembap";
-    if (t.soil_moisture_percent < RULES.CRITICAL_SOIL) soilNote = "Kritis, irigasi butuh persetujuan multi-sig";
-    else if (t.soil_moisture_percent < RULES.MIN_SOIL) soilNote = "Tanah kering";
-    $("hero-meta").textContent = `${soilNote} · ${r.device_id} · diperbarui ${ago(r.processed_at, d.serverTime)}`;
+    let note = "Tanah cukup lembap";
+    if (t.soil_moisture_percent < RULES.CRITICAL_SOIL) note = "Kritis, irigasi butuh persetujuan multi-sig";
+    else if (t.soil_moisture_percent < RULES.MIN_SOIL) note = "Tanah kering";
+    $("hero-meta").textContent = `${note} · ${r.device_id} · diperbarui ${ago(r.processed_at, d.serverTime)}`;
 
     const act = ACTUATOR[r.actuator_verification.status] || { label: r.actuator_verification.status, tone: "neutral", icon: "–" };
     const tiles = $("tiles");
@@ -490,12 +401,10 @@
       tile("Kelembapan udara", fmt(t.air_humidity_percent), "%", evalTile("hum", t.air_humidity_percent)),
       tile("pH air", fmt(t.water_ph), "", evalTile("ph", t.water_ph)),
       tile("Suhu tanah", fmt(t.soil_temperature_celsius), "°C", ["neutral", "–", "Informasi"]),
-      tile("Pompa", r.actuator_verification.pump_command === "ON" ? "ON" : "OFF", "",
-        [act.tone, act.icon, act.label]),
+      tile("Pompa", r.actuator_verification.pump_command === "ON" ? "ON" : "OFF", "", [act.tone, act.icon, act.label]),
     );
   }
 
-  // ---------- Grafik garis (small multiples, crosshair tersinkron) ----------
   function buildCharts() {
     const host = $("charts");
     for (const cfg of CHARTS) {
@@ -504,10 +413,8 @@
       wrap.append(tip);
       host.append(h("div", { class: "card chart-card" },
         h("h3", { text: cfg.title + (cfg.unit ? ` (${cfg.unit})` : "") }),
-        h("p", { class: "cap", text: cfg.cap }),
-        wrap));
+        h("p", { class: "cap", text: cfg.cap }), wrap));
       charts[cfg.key] = { cfg, wrap, tip };
-
       wrap.addEventListener("pointermove", (ev) => onChartPointer(cfg.key, ev));
       wrap.addEventListener("pointerleave", () => { state.hover = null; state.hoverChart = null; updateCrosshairs(); });
       wrap.addEventListener("focus", () => {
@@ -541,52 +448,46 @@
     const W = Math.max(wrap.clientWidth, 280), H = 200;
     const m = { l: 34, r: 48, t: 10, b: 26 };
     const iw = W - m.l - m.r, ih = H - m.t - m.b;
-    const [d0, d1] = cfg.domain;
-    const n = recs.length;
+    const [d0, d1] = cfg.domain, n = recs.length;
     const x = (i) => m.l + (n <= 1 ? iw / 2 : (i * iw) / (n - 1));
     const y = (v) => m.t + ih - ((Math.min(Math.max(v, d0), d1) - d0) / (d1 - d0)) * ih;
-    const vals = recs.map(cfg.get);
-    const last = vals[n - 1];
+    const vals = recs.map(cfg.get), last = vals[n - 1];
 
     const svg = s("svg", { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: "img",
       "aria-label": `${cfg.title}: nilai terakhir ${fmt(last, cfg.decimals)}${cfg.unit}, ${n} data` });
+    const gid = "grad-" + cfg.key;
+    const defs = s("defs");
+    const lg = s("linearGradient", { id: gid, x1: 0, y1: 0, x2: 0, y2: 1 });
+    lg.append(s("stop", { offset: "0%", "stop-color": cfg.color, "stop-opacity": 0.18 }), s("stop", { offset: "100%", "stop-color": cfg.color, "stop-opacity": 0 }));
+    defs.append(lg); svg.append(defs);
 
-    // Zona aturan (latar tipis), digambar di bawah semuanya
     for (const z of cfg.zones) {
       const top = y(z.to), bot = y(z.from);
-      svg.append(s("rect", { x: m.l, y: top, width: iw, height: Math.max(bot - top, 0),
-        fill: `var(--${z.tone})`, "fill-opacity": 0.12 }));
+      svg.append(s("rect", { x: m.l, y: top, width: iw, height: Math.max(bot - top, 0), fill: `var(--${z.tone})`, "fill-opacity": 0.12 }));
       if (bot - top >= 16) svg.append(s("text", { class: "zone-label", x: m.l + 6, y: top + 13 }, z.label));
     }
-    // Grid & sumbu Y
     for (const t of cfg.ticks) {
       svg.append(s("line", { x1: m.l, x2: m.l + iw, y1: y(t), y2: y(t), stroke: t === d0 ? "var(--axis)" : "var(--grid)", "stroke-width": 1 }));
       svg.append(s("text", { class: "tick", x: m.l - 6, y: y(t) + 4, "text-anchor": "end" }, fmt(t, 0)));
     }
-    // Label sumbu X: awal, tengah, akhir
     if (n) {
       const multiDay = !sameDay(recs[0].processed_at, recs[n - 1].processed_at);
       const lab = (i) => multiDay ? dateTime(recs[i].processed_at) : time(recs[i].processed_at);
       const idx = n > 2 ? [0, Math.floor((n - 1) / 2), n - 1] : [...Array(n).keys()];
-      idx.forEach((i, k) => svg.append(s("text", { class: "tick", x: x(i), y: H - 6,
-        "text-anchor": k === 0 ? "start" : k === idx.length - 1 ? "end" : "middle" }, lab(i))));
+      idx.forEach((i, k) => svg.append(s("text", { class: "tick", x: x(i), y: H - 6, "text-anchor": k === 0 ? "start" : k === idx.length - 1 ? "end" : "middle" }, lab(i))));
     }
-    // Garis data
     if (n > 1) {
-      const d = vals.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join("");
-      svg.append(s("path", { d, fill: "none", stroke: "var(--s1)", "stroke-width": 2,
-        "stroke-linejoin": "round", "stroke-linecap": "round" }));
+      const line = vals.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join("");
+      svg.append(s("path", { d: `${line}L${x(n - 1).toFixed(1)},${m.t + ih}L${x(0).toFixed(1)},${m.t + ih}Z`, fill: `url(#${gid})` }));
+      svg.append(s("path", { d: line, fill: "none", stroke: cfg.color, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }));
     }
-    // Titik & label nilai terakhir
     if (n) {
-      svg.append(s("circle", { cx: x(n - 1), cy: y(last), r: 4, fill: "var(--s1)", stroke: "var(--surface)", "stroke-width": 2 }));
-      svg.append(s("text", { class: "end-label", x: x(n - 1) + 8, y: y(last) + 4 }, fmt(last, cfg.decimals) + cfg.unit));
+      svg.append(s("circle", { cx: x(n - 1), cy: y(last), r: 4, fill: cfg.color, stroke: "var(--surface)", "stroke-width": 2 }));
+      svg.append(s("text", { class: "end-label", x: x(n - 1) + 12, y: y(last) + 4 }, fmt(last, cfg.decimals) + cfg.unit));
     }
-    // Crosshair (disembunyikan sampai hover)
     const cross = s("line", { y1: m.t, y2: m.t + ih, stroke: "var(--ink-2)", "stroke-width": 1, visibility: "hidden" });
-    const cdot = s("circle", { r: 4, fill: "var(--s1)", stroke: "var(--surface)", "stroke-width": 2, visibility: "hidden" });
+    const cdot = s("circle", { r: 4, fill: cfg.color, stroke: "var(--surface)", "stroke-width": 2, visibility: "hidden" });
     svg.append(cross, cdot);
-
     wrap.prepend(svg);
     c.geo = { x, y, m, iw, ih, n, offset, vals, recs, cross, cdot, W };
   }
@@ -595,8 +496,7 @@
     const g = charts[key].geo;
     if (!g || !g.n) return;
     const rect = charts[key].wrap.getBoundingClientRect();
-    const px = ev.clientX - rect.left;
-    const rel = g.n <= 1 ? 0 : Math.round(((px - g.m.l) / g.iw) * (g.n - 1));
+    const rel = g.n <= 1 ? 0 : Math.round(((ev.clientX - rect.left - g.m.l) / g.iw) * (g.n - 1));
     state.hover = g.offset + Math.min(Math.max(rel, 0), g.n - 1);
     state.hoverChart = key;
     updateCrosshairs();
@@ -607,58 +507,45 @@
       if (!g) continue;
       const i = state.hover == null ? -1 : state.hover - g.offset;
       if (i < 0 || i >= g.n) {
-        g.cross.setAttribute("visibility", "hidden");
-        g.cdot.setAttribute("visibility", "hidden");
-        tip.style.display = "none";
-        continue;
+        g.cross.setAttribute("visibility", "hidden"); g.cdot.setAttribute("visibility", "hidden");
+        tip.style.display = "none"; continue;
       }
       const cx = g.x(i), cy = g.y(g.vals[i]);
-      g.cross.setAttribute("x1", cx); g.cross.setAttribute("x2", cx);
-      g.cross.setAttribute("visibility", "visible");
-      g.cdot.setAttribute("cx", cx); g.cdot.setAttribute("cy", cy);
-      g.cdot.setAttribute("visibility", "visible");
-
+      g.cross.setAttribute("x1", cx); g.cross.setAttribute("x2", cx); g.cross.setAttribute("visibility", "visible");
+      g.cdot.setAttribute("cx", cx); g.cdot.setAttribute("cy", cy); g.cdot.setAttribute("visibility", "visible");
       if (state.hoverChart === cfg.key) {
-        const r = g.recs[i];
-        const dec = DECISIONS[r.decision] || { label: r.decision };
+        const r = g.recs[i], dec = DECISIONS[r.decision] || { label: r.decision };
         tip.textContent = "";
         tip.append(
           h("strong", { text: fmt(g.vals[i], cfg.decimals) + (cfg.unit ? " " + cfg.unit : "") }),
-          h("div", { class: "row" }, h("span", { class: "key" }), cfg.title),
+          h("div", { class: "row" }, h("span", { class: "key", style: `background:${cfg.color}` }), cfg.title),
           h("div", { class: "row", text: dateTime(r.processed_at) }),
           h("div", { class: "row", text: "Keputusan: " + dec.label }));
         tip.style.display = "block";
         const tw = tip.offsetWidth;
-        const left = cx + 12 + tw > g.W ? cx - 12 - tw : cx + 12;
-        tip.style.left = left + "px";
+        tip.style.left = (cx + 12 + tw > g.W ? cx - 12 - tw : cx + 12) + "px";
         tip.style.top = Math.max(cy - 30, 0) + "px";
       } else tip.style.display = "none";
     }
   }
 
-  // ---------- Keputusan, aktuator, air ----------
   function renderDecisions() {
-    const recs = state.data.records;
-    const counts = {};
+    const recs = state.data.records, counts = {};
     recs.forEach((r) => { counts[r.decision] = (counts[r.decision] || 0) + 1; });
     const keys = Object.keys(DECISIONS).concat(Object.keys(counts).filter((k) => !DECISIONS[k]));
     const total = recs.length;
     $("decision-hint").textContent = `Dari ${fmtInt(total)} data dalam rentang ini`;
-
     const bar = $("segbar");
     bar.textContent = "";
     bar.setAttribute("aria-label", keys.map((k) => `${(DECISIONS[k] || { label: k }).label}: ${counts[k] || 0}`).join(", "));
-    const barW = bar.clientWidth || 300;
-    const legend = $("decision-legend");
+    const barW = bar.clientWidth || 300, legend = $("decision-legend");
     legend.textContent = "";
     for (const k of keys) {
       const meta = DECISIONS[k] || { label: k, color: "var(--neutral)" };
-      const c = counts[k] || 0;
-      const share = total ? c / total : 0;
+      const c = counts[k] || 0, share = total ? c / total : 0;
       if (c > 0) {
         const pct = Math.round(share * 100) + "%";
-        const part = h("div", { class: "part", tabindex: "0", style: `flex:${c} 1 0;background:${meta.color}`,
-          "aria-label": `${meta.label}: ${c} (${pct})` });
+        const part = h("div", { class: "part", tabindex: "0", style: `flex:${c} 1 0;background:${meta.color}`, "aria-label": `${meta.label}: ${c} (${pct})` });
         if (share * barW >= 44) part.textContent = pct;
         const show = (ev) => showFloat(ev, `${fmtInt(c)} data · ${pct}`, meta.label);
         part.addEventListener("pointermove", show);
@@ -675,20 +562,14 @@
   }
 
   function renderActuator() {
-    const recs = state.data.records;
-    const counts = {};
+    const recs = state.data.records, counts = {};
     recs.forEach((r) => { const k = r.actuator_verification.status; counts[k] = (counts[k] || 0) + 1; });
     const keys = Object.keys(ACTUATOR).concat(Object.keys(counts).filter((k) => !ACTUATOR[k]));
-    const max = Math.max(1, ...Object.values(counts));
-    const host = $("actuator");
+    const max = Math.max(1, ...Object.values(counts)), host = $("actuator");
     host.textContent = "";
     for (const k of keys) {
-      const meta = ACTUATOR[k] || { label: k, tone: "neutral", icon: "–" };
-      const c = counts[k] || 0;
-      host.append(h("div", { class: "row" },
-        icon(meta),
-        h("span", { text: meta.label }),
-        h("span", { class: "num", text: fmtInt(c) }),
+      const meta = ACTUATOR[k] || { label: k, tone: "neutral", icon: "–" }, c = counts[k] || 0;
+      host.append(h("div", { class: "row" }, icon(meta), h("span", { text: meta.label }), h("span", { class: "num", text: fmtInt(c) }),
         h("div", { class: "bar" }, h("span", { style: `width:${(c / max) * 100}%;background:var(--${meta.tone})` }))));
     }
   }
@@ -703,15 +584,10 @@
     $("water-meta").textContent = `Pompa dilaporkan menyala ${fmtInt(pumpOn)} kali dari ${fmtInt(recs.length)} data`;
   }
 
-  // ---------- Keaslian ----------
   function renderIntegrity() {
-    const v = state.verify;
-    const host = $("counts");
-    host.textContent = "";
-    const probs = $("problems");
-    probs.textContent = "";
+    const v = state.verify, host = $("counts"), probs = $("problems");
+    host.textContent = ""; probs.textContent = "";
     if (!v) { $("verify-meta").textContent = "Belum diverifikasi."; return; }
-
     for (const k of INTEGRITY_ORDER) {
       const c = v.counts[k] || 0;
       if (!c && k !== "ASLI" && k !== "DIUBAH") continue;
@@ -721,14 +597,10 @@
         h("div", { class: "n", text: fmtInt(c) }),
         h("div", { class: "desc", text: meta.desc })));
     }
-
     const bad = v.items.filter((it) => it.status === "DIUBAH" || it.status === "RANTAI_PUTUS");
-    bad.slice(0, 10).forEach((it) => {
-      probs.append(h("li", null, icon(INTEGRITY[it.status]),
-        h("span", null, h("strong", { text: `Record #${it.index + 1}` }), " — " + it.detail)));
-    });
+    bad.slice(0, 10).forEach((it) => probs.append(h("li", null, icon(INTEGRITY[it.status]),
+      h("span", null, h("strong", { text: `Record #${it.index + 1}` }), " — " + it.detail))));
     if (bad.length > 10) probs.append(h("li", { text: `…dan ${bad.length - 10} record lainnya` }));
-
     const meta = $("verify-meta");
     meta.textContent = "";
     const ok = bad.length === 0;
@@ -739,8 +611,7 @@
 
   async function runVerify() {
     const btn = $("verify-btn");
-    btn.disabled = true;
-    btn.textContent = "Memverifikasi…";
+    btn.disabled = true; btn.textContent = "Memverifikasi…";
     try {
       const res = await fetch("/api/verify");
       if (!res.ok) throw new Error("HTTP " + res.status);
@@ -750,12 +621,10 @@
     } catch (err) {
       $("verify-meta").textContent = "Verifikasi gagal: " + err.message;
     } finally {
-      btn.disabled = false;
-      btn.textContent = "Verifikasi semua record";
+      btn.disabled = false; btn.textContent = "Verifikasi semua record";
     }
   }
 
-  // ---------- Tabel ----------
   function renderTable() {
     const { records, offset } = state.data;
     const byIndex = new Map((state.verify ? state.verify.items : []).map((it) => [it.index, it]));
@@ -767,8 +636,7 @@
       const r = records[i], abs = offset + i, t = r.telemetry, log = r.blockchain_log || {};
       const dec = DECISIONS[r.decision] || { label: r.decision, color: "var(--neutral)" };
       const act = ACTUATOR[r.actuator_verification.status] || { label: r.actuator_verification.status, tone: "neutral", icon: "–" };
-      const ver = byIndex.get(abs);
-      const verMeta = ver ? INTEGRITY[ver.status] : null;
+      const ver = byIndex.get(abs), verMeta = ver ? INTEGRITY[ver.status] : null;
       body.append(h("tr", null,
         h("td", { class: "num", text: abs + 1 }),
         h("td", { text: dateTime(r.processed_at) }),
@@ -776,8 +644,7 @@
         h("td", { class: "num", text: fmt(t.air_temperature_celsius) }),
         h("td", { class: "num", text: fmt(t.air_humidity_percent) }),
         h("td", { class: "num", text: fmt(t.water_ph) }),
-        h("td", null, h("span", { class: "cell-state" },
-          h("span", { class: "sw", style: `width:10px;height:10px;border-radius:3px;background:${dec.color}` }), dec.label)),
+        h("td", null, h("span", { class: "cell-state" }, h("span", { style: `width:10px;height:10px;border-radius:3px;background:${dec.color}` }), dec.label)),
         h("td", null, h("span", { class: "cell-state" }, icon(act), act.label.split(":")[0])),
         h("td", { class: "mono", title: log.hash || "", text: shortHash(log.hash) }),
         h("td", { class: "num", text: log.onchain ? fmtInt(log.onchain.block_number) : "–" }),
@@ -785,7 +652,6 @@
     }
   }
 
-  // ---------- Siklus data ----------
   function render() {
     const d = state.data;
     renderStatus();
@@ -794,12 +660,7 @@
     $("content").hidden = !has;
     if (!has) return;
     $("subtitle").textContent = `${d.records[d.records.length - 1].device_id} · ${fmtInt(d.total)} record di results.json · hash dicatat ke blockchain FarmData`;
-    renderLatest();
-    renderCharts();
-    renderDecisions();
-    renderActuator();
-    renderWater();
-    renderTable();
+    renderLatest(); renderCharts(); renderDecisions(); renderActuator(); renderWater(); renderTable();
   }
 
   async function fetchData() {
@@ -813,9 +674,7 @@
       render();
     } catch (err) {
       setPill("pill-gateway", "critical", "Server dashboard tidak terhubung", err.message);
-    } finally {
-      state.loading = false;
-    }
+    } finally { state.loading = false; }
   }
 
   $("range").addEventListener("click", (ev) => {
@@ -824,7 +683,7 @@
     for (const b of $("range").querySelectorAll("button")) b.setAttribute("aria-pressed", String(b === btn));
     state.limit = Number(btn.dataset.limit);
     state.hover = null;
-    $("scoped").classList.add("stale"); // tahan tampilan lama sampai data baru datang
+    $("scoped").classList.add("stale");
     fetchData();
   });
   $("auto").addEventListener("change", (ev) => { state.auto = ev.target.checked; });

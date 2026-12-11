@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 // scripts/deploy.js — Deploy FarmData + OTOMATIS menulis:
 //   deployment.json            (dipakai dashboard.js dan chain.js)
 //   config/contractInfo.json   (struktur sesi 21-22)
@@ -40,40 +39,5 @@ async function main() {
 
 main().catch((error) => {
   console.error("❌ Deploy failed:", error);
-=======
-// Deploy FarmData.sol ke jaringan (localhost) lalu simpan alamat + ABI
-// ke deployment.json supaya gateway.js bisa membacanya otomatis.
-const fs = require("fs");
-const path = require("path");
-const hre = require("hardhat");
-
-async function main() {
-  const FarmData = await hre.ethers.getContractFactory("FarmData");
-  const farmData = await FarmData.deploy();
-  await farmData.waitForDeployment();
-
-  const address = await farmData.getAddress();
-
-  // Ambil ABI dari artifact hasil compile
-  const artifact = await hre.artifacts.readArtifact("FarmData");
-
-  const deployment = {
-    address,
-    network: hre.network.name,
-    deployedAt: new Date().toISOString(),
-    abi: artifact.abi,
-  };
-
-  const outFile = path.join(__dirname, "..", "deployment.json");
-  fs.writeFileSync(outFile, JSON.stringify(deployment, null, 2));
-
-  console.log("✅ FarmData deployed to:", address);
-  console.log("📝 Info deploy disimpan ke:", outFile);
-  console.log("➡️  Sekarang jalankan: node gateway.js");
-}
-
-main().catch((error) => {
-  console.error(error);
->>>>>>> e6cc6dd6708666406a0c20ca29ba446166e18217
   process.exitCode = 1;
 });
